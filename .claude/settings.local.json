@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(ls -la 2>/dev/null; echo \"---PARENT---\"; ls -la /c/Users/sarao/ 2>/dev/null | head -40)",
+      "Read(//c/Users/sarao//**)"
+    ]
+  }
+}
